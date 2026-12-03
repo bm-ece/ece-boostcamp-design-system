@@ -1,6 +1,6 @@
 # ECE — Boostcamp Design System
 
-Référentiel de mise en forme et atelier de génération HTML/CSS pour les parcours pédagogiques ECE sur Boostcamp (Moodle). Version 1.0.0 de l’outil, issue du travail sur Operating Systems: Linux (ING3 · S6 · 2026–2027), réutilisable pour d’autres cours.
+Référentiel de mise en forme et atelier de génération HTML/CSS pour les parcours pédagogiques ECE sur Boostcamp (Moodle). Version 1.1.0 de l’outil, issue du travail sur Operating Systems: Linux (ING3 · S6 · 2026–2027), réutilisable pour d’autres cours.
 
 ## Démarrage
 
@@ -31,7 +31,7 @@ Source : ECE, Charte Graphique 2026, pages 7 (primaire), 9 (tertiaire), 13 (Ing�
 | Contour UI | `#C8DEDF` | Adaptation Boostcamp |
 | Index UI | `#E0F4F5` | Adaptation Boostcamp |
 | Alerte UI | `#FFF3E5` | Adaptation Boostcamp |
-| Désactivé | `#F4F6F6` / `#ADB5B7` | Adaptation Boostcamp |
+| Désactivé | `#EEF1F2` / `#718083` | Adaptation Boostcamp |
 
 Typographies : Funnel Display pour les titres, Funnel Sans pour le texte ; Arial en secours. Aucun téléchargement de police n’est intégré. L’orange est associé au cursus Ingénieur dans la charte ; pour un autre cursus, vérifier la couleur dédiée avant adaptation.
 
@@ -49,22 +49,163 @@ margin:0 0 2px 0;
 
 Ne pas revenir au rayon de 5 px, ne pas supprimer la bordure transparente ou le contour intérieur, ne pas modifier le conteneur parent ni introduire `!important` sans nécessité démontrée.
 
-| État | Fond proposé | Texte proposé |
-|---|---|---|
-| Par défaut | #F0F6F6 | #005157 |
-| Actif | #005157 | #FDFDFB |
-| Parent | #002124 | #FDFDFB |
-| Mis en évidence | #FFA64D | #002124 |
-| Désactivé | #F4F6F6 | #ADB5B7 |
-| Survol | #40B7BF | #002124 |
-| Enfants | #F0F6F6 | #005157 |
-| Index Enfant | #E0F4F5 | #005157 |
+Les huit CSS ci-dessous sont les valeurs exactes fournies pour le référentiel ECE. Ils sont chargés au démarrage et restent modifiables dans l’atelier.
 
-Les huit configurations complètes originales ne sont pas disponibles dans ce référentiel. Les couleurs, graisses, contours spécifiques et espacements supplémentaires de l’atelier sont des propositions ajustables. Avant de modifier un parcours déjà stabilisé, sauvegarder ses huit CSS exacts. La technique commune est validée ; le survol et l’affichage mobile restent à vérifier dans Boostcamp.
+### Par défaut
+
+```css
+background-color:#F0F6F6;
+color:#005157;
+font-family:'Funnel Sans',Arial,sans-serif;
+font-size:13px;
+font-weight:500;
+line-height:1.4;
+padding:8px 12px;
+text-decoration:none;
+border:2px solid transparent;
+background-clip:padding-box;
+border-radius:8px;
+box-shadow:inset 0 0 0 1px #C8DEDF;
+margin:0 0 2px 0;
+transition:background-color 0.2s ease,color 0.2s ease;
+```
+
+### Actif
+
+```css
+background-color:#005157;
+color:#FDFDFB;
+font-family:'Funnel Sans',Arial,sans-serif;
+font-size:13px;
+font-weight:700;
+line-height:1.4;
+padding:8px 12px;
+text-decoration:none;
+border:2px solid transparent;
+background-clip:padding-box;
+border-radius:8px;
+box-shadow:inset 0 0 0 1px #005157;
+margin:0 0 2px 0;
+transition:background-color 0.2s ease,color 0.2s ease;
+```
+
+### Parent
+
+```css
+background-color:#002124;
+color:#FDFDFB;
+font-family:'Funnel Sans',Arial,sans-serif;
+font-size:13px;
+font-weight:600;
+line-height:1.4;
+padding:8px 12px;
+text-decoration:none;
+border:2px solid transparent;
+background-clip:padding-box;
+border-radius:8px;
+box-shadow:inset 0 0 0 1px #002124;
+margin:0 0 2px 0;
+transition:background-color 0.2s ease,color 0.2s ease;
+```
+
+### Mis en évidence
+
+```css
+background-color:#FFA64D;
+color:#002124;
+font-family:'Funnel Sans',Arial,sans-serif;
+font-size:13px;
+font-weight:700;
+line-height:1.4;
+padding:8px 12px;
+text-decoration:none;
+border:2px solid transparent;
+background-clip:padding-box;
+border-radius:8px;
+box-shadow:inset 0 0 0 1px #FFA64D;
+margin:0 0 2px 0;
+transition:background-color 0.2s ease,color 0.2s ease;
+```
+
+### Désactivé
+
+```css
+background-color:#EEF1F2;
+color:#718083;
+font-family:'Funnel Sans',Arial,sans-serif;
+font-size:13px;
+font-weight:400;
+line-height:1.4;
+padding:8px 12px;
+text-decoration:none;
+border:2px solid transparent;
+background-clip:padding-box;
+border-radius:8px;
+box-shadow:inset 0 0 0 1px #DCE4E6;
+margin:0 0 2px 0;
+transition:background-color 0.2s ease,color 0.2s ease;
+```
+
+### Survol
+
+```css
+background-color:#40B7BF;
+color:#002124;
+font-family:'Funnel Sans',Arial,sans-serif;
+font-size:13px;
+font-weight:500;
+line-height:1.4;
+padding:8px 12px;
+text-decoration:none;
+border:2px solid transparent;
+background-clip:padding-box;
+border-radius:8px;
+box-shadow:inset 0 0 0 1px #40B7BF;
+margin:0 0 2px 0;
+transition:background-color 0.2s ease,color 0.2s ease;
+```
+
+### Enfants
+
+```css
+background-color:#F0F6F6;
+color:#005157;
+font-family:'Funnel Sans',Arial,sans-serif;
+font-size:13px;
+font-weight:500;
+line-height:1.4;
+padding:8px 12px;
+text-decoration:none;
+border:2px solid transparent;
+background-clip:padding-box;
+border-radius:8px;
+box-shadow:inset 0 0 0 1px #C8DEDF;
+margin:0 0 2px 0;
+transition:background-color 0.2s ease,color 0.2s ease;
+```
+
+### Index Enfant
+
+```css
+background-color:#E0F4F5;
+color:#005157;
+font-family:'Funnel Sans',Arial,sans-serif;
+font-size:13px;
+font-weight:600;
+line-height:1.4;
+padding:8px 12px;
+text-decoration:none;
+border:2px solid transparent;
+background-clip:padding-box;
+border-radius:8px;
+box-shadow:inset 0 0 0 1px #40B7BF;
+margin:0 0 2px 0;
+transition:background-color 0.2s ease,color 0.2s ease;
+```
 
 ### Utilisation
 
-Sélectionner un état dans l’atelier, ajuster les champs, renseigner les couleurs dans les champs Boostcamp correspondants, puis coller les déclarations CSS dans « Autres styles ». Copier les huit configurations pour les archiver. Le bouton de réinitialisation restaure les propositions de l’outil, pas une sauvegarde de Boostcamp.
+Sélectionner un état, modifier les champs ou le CSS complet, puis copier dans « Autres styles ». Les champs de couleur Boostcamp doivent rester cohérents avec les déclarations. Le bouton « Restaurer les 8 CSS ECE » recharge les valeurs exactes ci-dessus. Le survol et l’affichage mobile restent à vérifier dans Boostcamp.
 
 Pour les sous-onglets : « Niveau : Descendant de l’onglet précédent » ; pour l’index : « Texte du premier onglet du sous-niveau ». Marquer manuellement la semaine courante via « Marquer la section » si cette fonction est disponible. Ne pas supposer un marquage automatique.
 
@@ -85,4 +226,4 @@ Modèles : Accueil, Planning, Consignes, Projet, Sujet, Livrables, Ressources, D
 
 ## Limites et maintenance
 
-L’aperçu est une simulation, non une instance Moodle. Les filtres HTML, thèmes et versions de Boostcamp peuvent modifier le résultat. Les modifications de l’atelier ne sont pas persistées après rechargement. Aucun déploiement GitHub n’est effectué automatiquement. Ne pas considérer cet outil comme une publication officielle de l’ECE ; respecter les règles institutionnelles de diffusion et de propriété intellectuelle. Les huit styles définitifs pourront être intégrés dans une version ultérieure à partir de leurs sources exactes.
+L’aperçu est une simulation, non une instance Moodle. Les filtres HTML, thèmes et versions de Boostcamp peuvent modifier le résultat. Les modifications de l’atelier ne sont pas persistées après rechargement. Aucun déploiement GitHub n’est effectué automatiquement. Ne pas considérer cet outil comme une publication officielle de l’ECE ; respecter les règles institutionnelles de diffusion et de propriété intellectuelle. Les huit styles de référence fournis sont intégrés depuis la version 1.1.0.
