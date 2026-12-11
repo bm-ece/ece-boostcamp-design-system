@@ -227,3 +227,9 @@ Modèles : Accueil, Planning, Consignes, Projet, Sujet, Livrables, Ressources, D
 ## Limites et maintenance
 
 L’aperçu est une simulation, non une instance Moodle. Les filtres HTML, thèmes et versions de Boostcamp peuvent modifier le résultat. Les modifications de l’atelier ne sont pas persistées après rechargement. Aucun déploiement GitHub n’est effectué automatiquement. Ne pas considérer cet outil comme une publication officielle de l’ECE ; respecter les règles institutionnelles de diffusion et de propriété intellectuelle. Les huit styles de référence fournis sont intégrés depuis la version 1.1.0.
+
+## Version 1.2.0 — Sections pédagogiques hebdomadaires
+
+Ouvrir [weekly.html](weekly.html) depuis l’atelier. Sept exemples S07 à S13 sont intégrés au module autonome, avec trois variantes (standard, ZIP, interrogation sur feuille). Les textes et métadonnées sont éditables ; aperçu ordinateur/mobile, export HTML, import/export JSON et sauvegarde locale de la configuration courante. Les générateurs historiques restent inchangés et leur comportement de sauvegarde reste distinct.
+
+Les fichiers de référence sont à la racine : `S07.html` à `S13.html`, `standard-v1.3.html`, `external-resources-v1.3.html`, `paper-assessment-v1.3.html`. Voir [spécifications](weekly-section-v1.3.md), [compatibilité](boostcamp-compatibility.md) et [historique](CHANGELOG.md). Les exports HTML utilisent des styles inline. Vérifier le rendu dans Boostcamp après collage.
