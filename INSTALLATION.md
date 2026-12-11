@@ -1,3 +1,3 @@
-# Installation additive
+# Installation
 
-Copier les fichiers de cette archive à la racine de la branche feature/weekly-section-generator. Ne pas remplacer index.html ni README.md existants. Ajouter dans index.html un lien vers weekly.html, puis compléter README.md. Tester les deux générateurs historiques et le nouveau module avant fusion.
+Conserver `index.html` et `weekly.html` à la racine. Conserver les dossiers `docs/`, `examples/` et `templates/` lors du transfert. Les générateurs sont autonomes. Vérifier les fonctionnalités dans le navigateur et le rendu dans Boostcamp.
